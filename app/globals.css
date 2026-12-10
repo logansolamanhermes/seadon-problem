@@ -43,3 +43,7 @@ svg.scf-chart { width:100%; height:auto; max-width:560px; margin:.4rem 0 .2rem; 
 .scf-note p:first-child { margin-top:0; }
 .scf-note p:last-child { margin-bottom:0; }
 main table { display:block; overflow-x:auto; }
+
+.scf-table { font-size: .84rem; }
+.scf-table td, .scf-table th { padding: .5rem .5rem; }
+.scf-table td:first-child { white-space: nowrap; }

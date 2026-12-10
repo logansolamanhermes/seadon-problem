@@ -27,6 +27,21 @@ Total read and coded: 40 reviews, of which 17 were rated three stars or below. D
 
 Each review was read in full. Themes were assigned by keyword screening across the full review text and then checked by reading: support and responsiveness, shipping and fulfilment, stock accuracy, refunds, return-policy visibility, warranty outcomes, and product quality. A review can carry more than one theme. Counts are reported as "reviews mentioning the theme", never as shares of customers.
 
+## The operations audit
+
+One page of this file — [The operating layer, audited](/research/operations) — uses a different evidence type: counts of records the company publishes about itself, not customer accounts. Three sources:
+
+- **The storefront catalogue.** Seadon's site exposes its product catalogue at `seadon.co/products.json`, the same endpoint that powers its storefront. It was pulled once, on 10 December 2026, and every product's `available` flag read from it. Counts (products, variants, out-of-stock lines, markdowns) are a snapshot of that single read.
+- **The campaigns.** Each Kickstarter campaign publishes a public statistics endpoint. Backer counts and pledged totals are copied from those, not from marketing pages.
+- **The policy pages.** The FAQ, Returns Policy page, Refund policy and Terms of Service were fetched and searched for each clause. The presence/absence grid on that page is the literal result of searching the live text.
+
+## Limits of the operations audit
+
+- A stock flag is a moment in time. Four products showed no purchasable variant on the day read; that does not establish how long they had been that way, or how many customers ordered them while they were.
+- A markdown is not a fault. Discounting is normal retail. The audit only reports how many products carried one and how that overlaps with the final-sale tag.
+- Counting documents cannot tell you what share of orders failed. Seadon publishes no fulfilment or dispute statistics, so no failure rate is stated anywhere in this file.
+- All figures are dated. If a reader re-pulls the endpoint later, the numbers will differ — that is expected, and the point of dating them.
+
 ## Verification standard
 
 Every claim in this file falls into one of three buckets, and the page says which.

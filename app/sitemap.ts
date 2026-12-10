@@ -11,6 +11,7 @@ const routes = [
   '/research/fulfilment/',
   '/research/support/',
   '/research/policies/',
+  '/research/operations/',
   '/research/company-response/',
   '/research/methodology/',
   '/research/corrections/',

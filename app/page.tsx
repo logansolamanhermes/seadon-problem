@@ -26,7 +26,7 @@ const faqLd = {
       name: 'Is Seadon a legitimate company?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Seadon LLC is an operating outdoor-clothing company with a claimed Trustpilot profile since 2019 and a live store at seadon.co. The public record does not support describing it as a scam. It does show a consistent pattern of complaints about stock accuracy, return exclusions and slow support, alongside a large majority of five-star reviews.'
+        text: 'Seadon LLC is an operating outdoor-clothing company with a claimed Trustpilot profile since 2019 and a live store at seadon.co. The public record does not support describing it with words such as scam or fraud. It does show a consistent pattern of complaints about stock accuracy, return exclusions and slow support, alongside a large majority of five-star reviews.'
       }
     },
     {
@@ -95,10 +95,11 @@ export default function Home() {
       </div>
 
       <div className="scf-note">
-        <strong>Read this first.</strong> A 3.5 average with 80% five-star reviews is not the profile of a
-        company that defrauds everybody. It is the profile of a small company with a fulfilment and support
-        process that fails a minority of customers, hard, and in a repeating pattern. The useful question is
-        not “is Seadon a scam” but “which Seadon failures are predictable, and how do I avoid them”.
+        <strong>Read this first.</strong> A 3.5 average alongside 80% five-star reviews does not describe a company
+        that defrauds its customers. It describes a small company whose fulfilment and support process
+        fails a minority of customers badly, and in a repeating pattern. The useful question is
+        not whether Seadon is a “scam” — the record does not support that word — but which of
+        Seadon&apos;s operational failures are predictable, and how a buyer avoids them.
       </div>
 
       <h2>What the ratings actually look like</h2>
@@ -174,10 +175,11 @@ export default function Home() {
 
       <h2>The other side of the file</h2>
       <p>
-        Most Seadon customers who write publicly are happy. Positive reviews describe technical fabrics that
-        hold up, merino that resists odour, and — importantly — support that fixes problems quickly when it
-        engages, including replacements sent without argument and one owner-level intervention that resolved
-        a stalled exchange. Any honest reading has to hold both facts at once, and this file does.
+        Most Seadon customers who write publicly say they are satisfied. Positive reviews reviewed for this
+        file describe technical fabrics that hold up over months of travel, merino that resists odour, and —
+        importantly — support that resolves problems quickly when it engages, including replacements
+        described as sent without argument and one account of the founder personally intervening to
+        complete a stalled exchange.
       </p>
 
       <h2>Where to go next</h2>
@@ -189,6 +191,10 @@ export default function Home() {
         <li>
           <a href="/seadon-problem/research/case-files">Case files</a> — {CASES.length} individual complaints, dated and
           linked to their source review.
+        </li>
+        <li>
+          <a href="/seadon-problem/research/operations">Operations audit</a> — live stock flags, sale pricing and
+          campaign totals, straight from Seadon&apos;s own published data.
         </li>
         <li>
           <a href="/seadon-problem/research/policies">Published policy vs reported experience</a> — the comparison table
@@ -203,9 +209,10 @@ export default function Home() {
       <h2>Common questions</h2>
       <h3>Is Seadon a scam?</h3>
       <p>
-        On the public record, no. It is a real trading company with a live store, a claimed Trustpilot
-        profile since 2019 and thousands of positive reviews. The complaints are about execution —
-        stock, returns, support — not about taking money and vanishing.
+        The public record does not support that description. Seadon is a real trading company with a live
+        store, a claimed Trustpilot profile since 2019 and a large majority of positive reviews. The
+        complaints reviewed for this file concern execution — stock, returns, support — and none of the
+        reviewers quoted report paying and receiving nothing with no resolution.
       </p>
       <h3>Should I buy from Seadon?</h3>
       <p>

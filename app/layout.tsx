@@ -23,6 +23,7 @@ const NAV = [
   { href: '/research/fulfilment', label: 'Shipping & stock' },
   { href: '/research/support', label: 'Customer service' },
   { href: '/research/policies', label: 'Policy vs practice' },
+  { href: '/research/operations', label: 'Operations audit' },
   { href: '/research/case-files', label: 'Case files' },
   { href: '/research/company-response', label: 'Company response' },
   { href: '/research/methodology', label: 'Methodology' },
