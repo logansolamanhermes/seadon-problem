@@ -155,6 +155,23 @@ export default function Home() {
         </div>
       ))}
 
+      <h2>What the pattern actually is</h2>
+      <p>
+        Line up the two halves of Seadon's public footprint and they look like they came from different
+        companies. The brand side is well resourced — named technical fabrics, a material story, a 1% for
+        the Planet pledge, and a steady run of crowdfunding launches each with full campaign films and
+        photography. The operating side is thin — email-only support, no published service metrics, a
+        storefront that sells stock it does not have, and refunds that stall after the customer has
+        already complied.
+      </p>
+      <p>
+        Read plainly, that is a company whose spending is lopsided towards the visible and marketable, and
+        away from the unglamorous systems that decide whether a buyer gets what they paid for. It is also
+        the single most useful thing a buyer can know, because it predicts <em>where</em> things go wrong:
+        not in the product, which is well reviewed, but in stock, returns, refunds and response time.
+        The full analysis is in the <a href="/seadon-problem/research/">company profile</a>.
+      </p>
+
       <h2>The other side of the file</h2>
       <p>
         Most Seadon customers who write publicly are happy. Positive reviews describe technical fabrics that
