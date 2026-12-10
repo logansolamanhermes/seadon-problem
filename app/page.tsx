@@ -95,9 +95,9 @@ export default function Home() {
       </div>
 
       <div className="scf-note">
-        <strong>Read this first.</strong> A 3.5 average alongside 80% five-star reviews does not describe a company
-        that defrauds its customers. It describes a small company whose fulfilment and support process
-        fails a minority of customers badly, and in a repeating pattern. The useful question is
+        <strong>Read this first.</strong> A 3.5 average alongside 80% five-star reviews does not fit the picture of a
+        business that takes customers&apos; money and does not deliver. It fits a small company whose fulfilment
+        and support process fails a minority of customers badly, and in a repeating pattern. The useful question is
         not whether Seadon is a “scam” — the record does not support that word — but which of
         Seadon&apos;s operational failures are predictable, and how a buyer avoids them.
       </div>
