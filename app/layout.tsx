@@ -25,6 +25,7 @@ const NAV = [
   { href: '/research/policies', label: 'Policy vs practice' },
   { href: '/research/operations', label: 'Operations audit' },
   { href: '/research/unit-economics', label: 'Unit economics' },
+  { href: '/research/sustainability-claims', label: 'Green claims' },
   { href: '/research/case-files', label: 'Case files' },
   { href: '/research/company-response', label: 'Company response' },
   { href: '/research/methodology', label: 'Methodology' },

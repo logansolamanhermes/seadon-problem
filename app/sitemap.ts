@@ -13,6 +13,7 @@ const routes = [
   '/research/policies/',
   '/research/operations/',
   '/research/unit-economics/',
+  '/research/sustainability-claims/',
   '/research/company-response/',
   '/research/methodology/',
   '/research/corrections/',
